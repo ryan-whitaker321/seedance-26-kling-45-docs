@@ -1,0 +1,10 @@
+{
+  "name": "Seedance 2.6 & Kling 4.5 Docs",
+  "theme": "#38bdf8",
+  "sidebar": [
+    [
+      "Overview",
+      "/"
+    ]
+  ]
+}
